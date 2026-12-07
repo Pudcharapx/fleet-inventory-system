@@ -13,7 +13,7 @@
 
 ### สัปดาห์ที่ 1 — System Design & Setup
 - [x] ขึ้นโครงโปรเจกต์ Docker Compose (PostgreSQL + Redis)
-- [ ] สร้าง Repo บน GitHub
+- [x] สร้าง Repo บน GitHub
 - [x] ออกแบบตารางฐานข้อมูล: `Vehicles`, `Parts`, `Stock_Transactions`, `Work_Orders`, `Users`
 
 ### สัปดาห์ที่ 2 — Auth & RBAC
